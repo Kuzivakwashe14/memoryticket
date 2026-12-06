@@ -1,4 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#16a34a"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">M</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="48%" r="62%" fx="50%" fy="48%">
+      <stop offset="0%" stop-color="#24193B" />
+      <stop offset="56%" stop-color="#141021" />
+      <stop offset="100%" stop-color="#0B0A10" />
+    </radialGradient>
+
+    <linearGradient id="paperGrad" x1="0%" y1="0%" x2="8%" y2="100%">
+      <stop offset="0%" stop-color="#FCFBF7" />
+      <stop offset="100%" stop-color="#F2EFE8" />
+    </linearGradient>
+
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#1E1644" />
+      <stop offset="52%" stop-color="#3E247E" />
+      <stop offset="100%" stop-color="#6035A0" />
+    </linearGradient>
+
+    <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B084EB" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#7A4CA1" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#4A2785" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="ticketShadow" x="-18%" y="-14%" width="140%" height="136%">
+      <feDropShadow dx="4" dy="14" stdDeviation="16" flood-color="#040208" flood-opacity="0.58" />
+    </filter>
+
+    <clipPath id="photoClip">
+      <rect x="24" y="31" width="182" height="154" rx="10" />
+    </clipPath>
+  </defs>
+
+  <!-- Nocturnal indigo vignette ground -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Tilted scalloped Memory Ticket stub -->
+  <g transform="translate(256 256) rotate(-5) translate(-115 -164)" filter="url(#ticketShadow)">
+    <path
+      d="M 8 0
+         L 27.5 0 A 9.5 9.5 0 0 0 46.5 0
+         L 66.5 0 A 9.5 9.5 0 0 0 85.5 0
+         L 105.5 0 A 9.5 9.5 0 0 0 124.5 0
+         L 144.5 0 A 9.5 9.5 0 0 0 163.5 0
+         L 183.5 0 A 9.5 9.5 0 0 0 202.5 0
+         L 222 0 A 8 8 0 0 1 230 8
+         L 230 221 A 17 17 0 0 0 230 255
+         L 230 320 A 8 8 0 0 1 222 328
+         L 202.5 328 A 9.5 9.5 0 0 0 183.5 328
+         L 163.5 328 A 9.5 9.5 0 0 0 144.5 328
+         L 124.5 328 A 9.5 9.5 0 0 0 105.5 328
+         L 85.5 328 A 9.5 9.5 0 0 0 66.5 328
+         L 46.5 328 A 9.5 9.5 0 0 0 27.5 328
+         L 8 328 A 8 8 0 0 1 0 320
+         L 0 255 A 17 17 0 0 0 0 221
+         L 0 8 A 8 8 0 0 1 8 0 Z"
+      fill="url(#paperGrad)"
+    />
+
+    <!-- Nocturnal mountainscape photo aperture -->
+    <g clip-path="url(#photoClip)">
+      <rect x="24" y="31" width="182" height="154" fill="url(#skyGrad)" />
+      <circle cx="155" cy="74" r="66" fill="url(#moonHalo)" />
+      <circle cx="155" cy="74" r="24" fill="#FCF4E0" />
+      <path d="M 24 148 L 88 106 L 146 130 L 206 146 L 206 185 L 24 185 Z" fill="#221B3A" />
+      <path d="M 24 162 L 86 156 L 154 118 L 206 140 L 206 185 L 24 185 Z" fill="#12101C" />
+    </g>
+
+    <!-- Title, subtitle & signature violet pill -->
+    <rect x="24" y="199" width="116" height="9" rx="4.5" fill="#2B2B32" />
+    <rect x="24" y="214" width="74" height="6.5" rx="3.25" fill="#93919B" />
+    <rect x="166" y="207" width="40" height="10" rx="3.5" fill="#8A50ED" />
+
+    <!-- Tear-line perforation dashes -->
+    <g fill="#BBB8B1">
+      <rect x="28" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="48.8" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="69.6" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="90.4" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="111.2" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="132" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="152.8" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="173.6" y="235" width="7.5" height="6" rx="1.5" />
+      <rect x="194.4" y="235" width="7.5" height="6" rx="1.5" />
+    </g>
+
+    <!-- Stub footer metadata bars -->
+    <rect x="24" y="268" width="124" height="6.5" rx="3.25" fill="#8E8C95" />
+    <rect x="24" y="281" width="76" height="6.5" rx="3.25" fill="#B0AEB6" />
+  </g>
 </svg>
